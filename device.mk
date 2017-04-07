@@ -142,7 +142,8 @@ PRODUCT_PACKAGES += \
     MssiWifiCountryOverlay \
     NcmTetheringOverlay \
     SettingsProviderOverlaySunstone \
-    SystemUIOverlaySunstone
+    SystemUIOverlaySunstone \
+    WifiOverlaySunstone
 
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 

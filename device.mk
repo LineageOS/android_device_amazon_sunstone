@@ -139,6 +139,7 @@ PRODUCT_PACKAGES += \
     LineageSDKOverlaySunstone \
     LineageSettingsOverlaySunstone \
     LineageSettingsProviderOverlaySunstone \
+    MssiWifiCountryOverlay \
     NcmTetheringOverlay \
     SettingsProviderOverlaySunstone \
     SystemUIOverlaySunstone

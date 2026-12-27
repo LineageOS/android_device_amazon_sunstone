@@ -205,8 +205,10 @@ vendor/lib64/libbluetooth_mtk.so
 vendor/lib64/libbt-vendor.so
 
 # Bluetooth (Firmware)
-vendor/firmware/BT_RAM_CODE_MT7902_1_1_hdr.bin
 vendor/firmware/bt_mt7902_1_1.cfg
+
+# Bluetooth (Firmware) - from linux-firmware 20260309
+vendor/firmware/BT_RAM_CODE_MT7902_1_1_hdr.bin|fbc3fc5dfe2f4814b3ab20578ece1903d3fb2955
 
 # Camera
 vendor/bin/hw/camerahalserver

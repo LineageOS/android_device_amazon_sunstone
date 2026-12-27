@@ -15,6 +15,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 # Setup dalvik vm configs
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
+# Accessories
+PRODUCT_PACKAGES += \
+    vendor.lineage.accessories-service.amazon
+
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio.effect@6.0-impl:32 \
@@ -150,10 +154,6 @@ PRODUCT_PACKAGES += \
     WifiOverlaySunstone
 
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
-
-# Pen
-PRODUCT_PACKAGES += \
-    AmazonPen
 
 # Permissions
 PRODUCT_COPY_FILES += \

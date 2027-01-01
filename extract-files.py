@@ -91,6 +91,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
     'vendor/lib64/libcamalgo.platform2.so': blob_fixup()
         .sig_replace('10 00 00 b0 11 2e 41 f9 10 62 09 91 20 02 1f d6', 'e0 03 1f 2a c0 03 5f d6'),
+    'vendor/lib64/libdpframework.so': blob_fixup()
+        .sig_replace('00 01 80 3d d5 0b 00 36 f5 37 00 b9', '00 01 80 3d b5 17 00 36'),
     'vendor/lib64/libmtkcam_hal_android_app_cbadaptor.so': blob_fixup()
         .replace_needed('android.frameworks.displayservice@1.0.so',
                         'lineage.frameworks.displayservice@1.0.so')

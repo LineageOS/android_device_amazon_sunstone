@@ -63,6 +63,7 @@ ro.surface_flinger.supports_background_blur=1
 
 # TEE
 ro.vendor.mtk_op_tee_support=1
+ro.vendor.mtk_sec_video_path_support=1
 
 # USB
 vendor.usb.controller=112b1000.usb

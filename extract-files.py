@@ -61,7 +61,18 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.6-impl.so',
      'vendor/lib64/libmtkcam_hal_android_app_cbadaptor.so'): blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
-    ('vendor/lib/libMtkOmxVdecEx.so', 'vendor/lib/libMtkOmxVenc.so'): blob_fixup()
+    'vendor/lib/libMtkOmxVdecEx.so': blob_fixup()
+        .replace_needed('libui.so', 'libui-v30.so')
+        .sig_replace('40 00 00 00 80 00 00 00 01 00 00 00', '40 00 00 00 80 00 00 00 00 02 00 00 09 00 00 00 00 08 00 00 0b 00 00 00 00 10 00 00 0c 00 00 00 00 40 00 00 0e 00 00 00')
+        .sig_replace('11 20 02 21', '04')
+        .sig_replace('01 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00', '00 01 00 00 04 00 00 00 00 02 00 00 04 00 00 00 00 10 00 00 06 00 00 00 00 20 00 00 06 00 00 00 00 00 01 00 08 00 00 00 00 00 02 00 08 00 00 00 00 00 00 01 0c 00 00 00 00 00 00 02 0c 00 00 00')
+        .sig_replace('1a 20 09 21', '08')
+        .sig_replace('1a 20 0a 21', '08')
+        .sig_replace('01 00 00 00 02 00 00 00 02 00 00 00 05 00 00 00', '10 00 00 00 0d 00 00 00 20 00 00 00 0f 00 00 00 40 00 00 00 12 00 00 00 80 00 00 00 14 00 00 00 00 01 00 00 17 00 00 00')
+        .sig_replace('0e 20 06 21', '05')
+        .sig_replace('01 00 00 00 08 00 00 00 02 00 00 00', '10 00 00 00 0d 00 00 00 20 00 00 00 0f 00 00 00 00 01 00 00 12 00 00 00 00 02 00 00 14 00 00 00 00 10 00 00 17 00 00 00')
+        .sig_replace('18 20 0b 21', '05'),
+    'vendor/lib/libMtkOmxVenc.so': blob_fixup()
         .replace_needed('libui.so', 'libui-v30.so'),
     ('vendor/lib/libh264enc_sa.ca7.so', 'vendor/lib/libmp4enc_sa.ca7.so', 'vendor/lib/libthha.so',
      'vendor/lib/libvc1dec_sa.ca7.so', 'vendor/lib/libvcodec_oal.so', 'vendor/lib/libvp8dec_sa.ca7.so',

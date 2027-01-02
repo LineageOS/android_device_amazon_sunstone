@@ -19,6 +19,10 @@ on init
     write /dev/cpuset/system-background/cpus 0-3
     write /dev/cpuset/top-app/cpus 0-7
 
+    # DMA-BUF heaps
+    symlink /dev/dma_heap/mtk_mm /dev/mtk_mm
+    symlink /dev/dma_heap/mtk_svp /dev/mtk_svp
+
     # Network
     write /proc/sys/net/core/rmem_max 8388608
     write /proc/sys/net/core/wmem_max 8388608
